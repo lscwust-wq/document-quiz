@@ -1,0 +1,16 @@
+{
+  "name": "document-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "文档刷题：浏览器本地导入 DOC/DOCX/Excel/PDF 题库的纯前端刷题网站",
+  "scripts": {
+    "test": "node tests/run-all.js",
+    "preview": "python3 -m http.server 8788 --directory dist"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
